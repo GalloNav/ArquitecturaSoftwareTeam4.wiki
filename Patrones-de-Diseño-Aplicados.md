@@ -1,4 +1,4 @@
-# Patrón MVC
+# a. Patrón MVC
 
 # Diagrama UML simple (clases: Modelo, Vista, Controlador)
 

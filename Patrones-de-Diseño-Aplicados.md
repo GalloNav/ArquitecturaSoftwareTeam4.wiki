@@ -1,3 +1,5 @@
+# Patrón MVC
+
 # Diagrama UML simple (clases: Modelo, Vista, Controlador)
 
 <img width="830" height="401" alt="image" src="https://github.com/user-attachments/assets/f9a082c0-cd32-407d-a477-2912fa0b48d5" />
@@ -33,7 +35,7 @@ Los controladores coordinan la comunicación entre la Vista y el Modelo:
 - ControladorTurno (Java)
 - Broker (Java)
 - client.js / WebSocketClient.js (JS)
-- server.js (NodeBridge) [opcional incluirlo]
+- server.js (NodeBridge)
 
 Se encargan de procesar acciones del jugador, actualizar el modelo
 y enviar eventos a los clientes conectados.

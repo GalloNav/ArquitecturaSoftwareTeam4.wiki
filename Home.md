@@ -11,6 +11,7 @@
 
 ## Repositorios
 `https://github.com/GalloNav/ArquitecturaSoftwareTeam4`
+`https://github.com/MissCandyBerry/Parchis-Web.git`
 
 ## Descripción del proyecto
 

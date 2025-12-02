@@ -3,11 +3,11 @@
 ## Curso: Arquitectura de Software
 
 ## Equipo
-- Jesús Sergio Aboytia  – ID 252037 – Rol: 
-- Ana Lucía Aguilar     – ID 94300  – Rol: 
-- Dulce María Hernández – ID 252538 – Rol: 
-- Miguel Ernesto Leyva  – ID 252626 – Rol: 
-- José María Quiroz     – ID 252973 – Rol: 
+- Jesús Sergio Aboytia  – ID 252037 – Rol: backend
+- Ana Lucía Aguilar     – ID 94300  – Rol: backend
+- Dulce María Hernández – ID 252538 – Rol: frontend
+- Miguel Ernesto Leyva  – ID 252626 – Rol: backend
+- José María Quiroz     – ID 252973 – Rol: backend
 
 ## Repositorios
 `https://github.com/GalloNav/ArquitecturaSoftwareTeam4`

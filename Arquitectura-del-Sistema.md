@@ -8,7 +8,9 @@ Este diagrama muestra en qué nodo físico se ejecuta cada componente y qué pro
 
 <img width="997" height="617" alt="Diagrama Despliegue" src="https://github.com/user-attachments/assets/882fb20f-9362-44bd-9185-05ec5db1f49e" />
 
-### Estilo arquitectónico: Event-Driven Architecture (EDA)
+# Estilo arquitectónico: Event-Driven Architecture (EDA)
+
+<img width="1007" height="510" alt="image" src="https://github.com/user-attachments/assets/254c2fa8-16d1-41c9-80c0-6403050cedf7" />
 
 El proyecto utiliza un estilo arquitectónico orientado a eventos (EDA).  
 En este estilo los componentes no se llaman directamente entre sí, sino que publican y consumen eventos. Cada evento describe algo que ocurrió en el sistema (por ejemplo: `JUGADOR_CONECTADO`, `PARTIDA_INICIADA`, `TURNO_CAMBIADO`, `FICHA_MOVIDA`, `VICTORIA`), y otros componentes reaccionan a esos eventos.

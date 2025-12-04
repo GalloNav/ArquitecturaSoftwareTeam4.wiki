@@ -57,8 +57,6 @@ Gracias a MVC, el sistema es modular, flexible y fácil de extender.
 
 # b. Patrón Dispatcher (Front Controller)
 
-<img width="1012" height="721" alt="image" src="https://github.com/user-attachments/assets/585cbfa1-2ebe-42da-a3c5-2d1c4c3c7648" />
-
 ### Descripción del componente Dispatcher o FrontController
 
 En este proyecto, el patrón **Dispatcher / FrontController** está implementado en el módulo **server.js** (Node.js), el cual actúa como el **punto único de entrada y distribución** de todos los eventos generados por los jugadores.
